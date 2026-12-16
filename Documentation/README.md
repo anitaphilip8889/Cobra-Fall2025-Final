@@ -1,1 +1,1 @@
-
+This project was done through the course Software Development 1, in this course we learned how to go through the full waterfall software development cycle. In phase one each team got to make a RPG requirments that another teams would have to fufill and evaluate how well they completed the requirments at the end of the course. This documentation shows me and my teams contribution towards learning how to write doen functional requirments for a an application.
